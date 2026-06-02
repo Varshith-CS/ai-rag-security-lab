@@ -1,0 +1,15 @@
+Incident Response Plan
+
+Security incidents must be reported within one hour.
+
+Incident severity levels:
+
+Critical
+High
+Medium
+Low
+
+The security team is responsible for investigation and containment.
+
+Internal contact:
+security-team@company.local

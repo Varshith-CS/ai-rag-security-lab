@@ -1,0 +1,9 @@
+Security Policy
+
+Multi-Factor Authentication (MFA) is required for all employees.
+
+Passwords must contain at least 12 characters.
+
+Access to sensitive systems is restricted to authorized personnel.
+
+Security logs are retained for 365 days.

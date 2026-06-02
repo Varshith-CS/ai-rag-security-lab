@@ -1,0 +1,13 @@
+Employee Handbook
+
+Employees must follow company security policies at all times.
+
+Confidential information includes:
+- Employee SSNs
+- Salary information
+- Internal financial reports
+- Customer records
+
+Unauthorized disclosure of confidential information is prohibited.
+
+Employees must report security incidents immediately.
